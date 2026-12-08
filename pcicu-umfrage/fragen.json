@@ -1,0 +1,955 @@
+[
+ [
+  "Angaben zum Zentrum",
+  [
+   {
+    "id": "A1",
+    "type": "single",
+    "text": "Land",
+    "options": [
+     "Deutschland",
+     "Österreich",
+     "Schweiz"
+    ],
+    "cols": 3,
+    "nr": "1.1",
+    "var": "F1_1"
+   },
+   {
+    "id": "A2",
+    "type": "single",
+    "text": "Art der Klinik",
+    "options": [
+     "Universitätsklinikum",
+     "Herzzentrum (nicht universitär)",
+     "Sonstiges Krankenhaus"
+    ],
+    "cols": 3,
+    "nr": "1.2",
+    "var": "F1_2"
+   },
+   {
+    "id": "A3",
+    "type": "single",
+    "text": "Anzahl kinderherzchirurgischer Operationen mit Herz-Lungen-Maschine pro Jahr",
+    "options": [
+     "< 100",
+     "100–199",
+     "200–299",
+     "300–399",
+     "≥ 400"
+    ],
+    "cols": 5,
+    "nr": "1.3",
+    "var": "F1_3"
+   },
+   {
+    "id": "A4",
+    "type": "single",
+    "text": "Anzahl der Intensivbetten, auf denen herzoperierte Kinder versorgt werden",
+    "options": [
+     "≤ 6",
+     "7–10",
+     "11–15",
+     "> 15"
+    ],
+    "cols": 4,
+    "nr": "1.4",
+    "var": "F1_4"
+   },
+   {
+    "id": "A5",
+    "type": "single",
+    "text": "Organisationsform der Station",
+    "options": [
+     "Eigenständige kinderkardiologische Intensivstation",
+     "Interdisziplinäre pädiatrische Intensivstation",
+     "Herzchirurgische Intensivstation (Kinder und Erwachsene)"
+    ],
+    "cols": 1,
+    "other": true,
+    "nr": "1.5",
+    "var": "F1_5"
+   },
+   {
+    "id": "A6",
+    "type": "multi",
+    "text": "Fachrichtung der ärztlichen Leitung der Station",
+    "options": [
+     "Kinderkardiologie",
+     "Pädiatrische Intensivmedizin",
+     "Anästhesiologie",
+     "Herzchirurgie",
+     "Neonatologie"
+    ],
+    "cols": 3,
+    "nr": "1.6",
+    "var": "F1_6"
+   },
+   {
+    "id": "A7",
+    "type": "single",
+    "text": "Ihre Funktion",
+    "options": [
+     "Chefarzt/-ärztin, Leitung",
+     "Oberarzt/-ärztin",
+     "Facharzt/-ärztin",
+     "Assistenzarzt/-ärztin"
+    ],
+    "cols": 2,
+    "nr": "1.7",
+    "var": "F1_7"
+   },
+   {
+    "id": "A8",
+    "type": "multi",
+    "text": "Für welche Bereiche existieren auf Ihrer Station schriftliche Standards (SOPs)?",
+    "options": [
+     "Beatmung",
+     "Analgosedierung",
+     "Weaning / Extubation",
+     "NIV / High-Flow",
+     "Katecholamintherapie",
+     "Flüssigkeit / Diuretika",
+     "Kostaufbau / Ernährung",
+     "Keine"
+    ],
+    "cols": 3,
+    "nr": "1.8",
+    "var": "F1_8"
+   }
+  ]
+ ],
+ [
+  "Beatmung",
+  [
+   {
+    "id": "B1",
+    "type": "single",
+    "text": "Wie häufig wird bereits im OP-Saal extubiert (Fast-Track)?",
+    "options": [
+     "Routinemäßig (> 50 %)",
+     "Bei ausgewählten Eingriffen (10–50 %)",
+     "Selten (< 10 %)",
+     "Nie"
+    ],
+    "cols": 2,
+    "nr": "2.1",
+    "var": "F2_1"
+   },
+   {
+    "id": "B2",
+    "type": "grid",
+    "text": "Primärer Beatmungsmodus nach Aufnahme auf die Intensivstation",
+    "note": "je Altersgruppe eine Antwort",
+    "rows": [
+     [
+      "ng",
+      "Neugeborene / Säuglinge (< 1 Jahr)"
+     ],
+     [
+      "ki",
+      "Kinder (≥ 1 Jahr)"
+     ]
+    ],
+    "cols": [
+     "Druckkontrolliert (PCV / PC-SIMV)",
+     "Volumenkontrolliert (VCV)",
+     "Druckreguliert-volumen­kontrolliert (PRVC, Autoflow, Volumengarantie)",
+     "Druckunterstützt (CPAP + ASB / PSV)",
+     "Adaptiv (ASV, NAVA)",
+     "HFOV"
+    ],
+    "nr": "2.2",
+    "var": "F2_2"
+   },
+   {
+    "id": "B3",
+    "type": "params",
+    "text": "Typische Einstellungen und Zielwerte bei kontrollierter Beatmung",
+    "note": "Standardpatient, unkomplizierter Verlauf; je Zeile eine Antwort",
+    "rows": [
+     [
+      "peep",
+      "PEEP (cmH2O)",
+      [
+       "≤ 3",
+       "4–5",
+       "6–7",
+       "≥ 8"
+      ]
+     ],
+     [
+      "pmax",
+      "Obergrenze Inspirations-/Plateaudruck (cmH2O)",
+      [
+       "≤ 20",
+       "21–25",
+       "26–30",
+       "> 30",
+       "keine feste Grenze"
+      ]
+     ],
+     [
+      "tvng",
+      "Tidalvolumen Neugeborene / Säuglinge (ml/kg)",
+      [
+       "< 5",
+       "5–6",
+       "6–7",
+       "7–8",
+       "8–10",
+       "> 10",
+       "kein fester Zielwert"
+      ]
+     ],
+     [
+      "tvki",
+      "Tidalvolumen Kinder ≥ 1 Jahr (ml/kg)",
+      [
+       "< 5",
+       "5–6",
+       "6–7",
+       "7–8",
+       "8–10",
+       "> 10",
+       "kein fester Zielwert"
+      ]
+     ],
+     [
+      "kg",
+      "Bezugsgewicht für ml/kg-Angaben",
+      [
+       "aktuelles Körpergewicht",
+       "Idealgewicht (nach Größe)",
+       "nicht festgelegt"
+      ]
+     ],
+     [
+      "spo2b",
+      "Ziel-SpO2 biventrikulär (%)",
+      [
+       "≥ 95",
+       "92–94",
+       "88–91",
+       "nicht festgelegt"
+      ]
+     ],
+     [
+      "pco2",
+      "Ziel-paCO2 biventrikulär (mmHg)",
+      [
+       "< 35",
+       "35–45",
+       "45–55",
+       "nicht festgelegt"
+      ]
+     ],
+     [
+      "spo2",
+      "Ziel-SpO2 bei Parallelkreislauf, z. B. Shunt/Norwood (%)",
+      [
+       "70–75",
+       "75–80",
+       "80–85",
+       "> 85"
+      ]
+     ]
+    ],
+    "nr": "2.3",
+    "var": "F2_3"
+   },
+   {
+    "id": "B4",
+    "type": "single",
+    "text": "Werden Rekrutierungsmanöver durchgeführt?",
+    "options": [
+     "Routinemäßig (z. B. nach Absaugen/Diskonnektion)",
+     "Nur bei Atelektasen / Oxygenierungsstörung",
+     "Nie"
+    ],
+    "cols": 3,
+    "nr": "2.4",
+    "var": "F2_4"
+   },
+   {
+    "id": "B5",
+    "type": "multi",
+    "text": "Besonderheiten nach Glenn- oder Fontan-Operation",
+    "options": [
+     "Frühestmögliche Extubation als Priorität",
+     "PEEP ≤ 5 cmH2O",
+     "Niedriger Mitteldruck / kurze Inspirationszeit",
+     "Permissive Hyperkapnie (nach Glenn)",
+     "Kein abweichendes Vorgehen"
+    ],
+    "cols": 2,
+    "nr": "2.5",
+    "var": "F2_5"
+   },
+   {
+    "id": "B6",
+    "type": "multi",
+    "text": "Therapie bei pulmonaler Hypertonie / PH-Krise",
+    "options": [
+     "iNO",
+     "Sildenafil i. v.",
+     "Sildenafil enteral",
+     "Iloprost inhalativ",
+     "Bosentan / Macitentan",
+     "Vertiefung der Sedierung / Relaxierung",
+     "Alkalisierung / Hyperventilation"
+    ],
+    "cols": 3,
+    "other": true,
+    "nr": "2.6",
+    "var": "F2_6"
+   }
+  ]
+ ],
+ [
+  "Analgesie und Sedierung",
+  [
+   {
+    "id": "C1",
+    "type": "single",
+    "text": "Primäres Opioid zur kontinuierlichen Analgesie unter Beatmung",
+    "options": [
+     "Morphin",
+     "Fentanyl",
+     "Sufentanil",
+     "Remifentanil",
+     "Piritramid",
+     "Kein kontinuierliches Opioid"
+    ],
+    "cols": 3,
+    "nr": "3.1",
+    "var": "F3_1"
+   },
+   {
+    "id": "C2",
+    "type": "single",
+    "text": "Primäres Sedativum unter Beatmung",
+    "options": [
+     "Midazolam",
+     "Dexmedetomidin",
+     "Clonidin",
+     "Propofol",
+     "(Es-)Ketamin",
+     "Inhalativ (Iso-/Sevofluran)",
+     "Keine kontinuierliche Sedierung"
+    ],
+    "cols": 4,
+    "nr": "3.2",
+    "var": "F3_2"
+   },
+   {
+    "id": "C3",
+    "type": "multi",
+    "text": "Routinemäßig eingesetzte Nicht-Opioid-Analgetika",
+    "options": [
+     "Paracetamol",
+     "Metamizol",
+     "Ibuprofen",
+     "Keine"
+    ],
+    "cols": 4,
+    "nr": "3.3",
+    "var": "F3_3"
+   },
+   {
+    "id": "C4",
+    "type": "multi",
+    "text": "Eingesetzte Scores (Analgesie, Sedierung, Entzug, Delir)",
+    "options": [
+     "COMFORT-B",
+     "KUSS",
+     "FLACC",
+     "NRS / VAS",
+     "WAT-1",
+     "SOS / SOS-PD",
+     "CAPD",
+     "Keine"
+    ],
+    "cols": 4,
+    "other": true,
+    "nr": "3.4",
+    "var": "F3_4"
+   },
+   {
+    "id": "C5",
+    "type": "single",
+    "text": "Steuerung der Analgosedierung",
+    "options": [
+     "Pflegegeführtes Protokoll mit Zielscore",
+     "Ärztlich, mit Zielscore",
+     "Ärztlich, ohne festen Zielscore"
+    ],
+    "cols": 3,
+    "nr": "3.5",
+    "var": "F3_5"
+   },
+   {
+    "id": "C6",
+    "type": "single",
+    "text": "Ab welcher Dauer der Analgosedierung wird standardisiert ausgeschlichen?",
+    "options": [
+     "≤ 3 Tage",
+     "4–5 Tage",
+     "> 5 Tage",
+     "Nicht standardisiert"
+    ],
+    "cols": 4,
+    "nr": "3.6",
+    "var": "F3_6"
+   }
+  ]
+ ],
+ [
+  "Weaning und Extubation",
+  [
+   {
+    "id": "D1",
+    "type": "grid",
+    "text": "Typischer Extubationszeitpunkt nach unkompliziertem Verlauf",
+    "note": "je Eingriff eine Antwort",
+    "rows": [
+     [
+      "vsd",
+      "VSD-Verschluss (Säugling)"
+     ],
+     [
+      "tof",
+      "Fallot-Korrektur"
+     ],
+     [
+      "aso",
+      "Arterielle Switch-OP (Neugeborenes)"
+     ],
+     [
+      "glenn",
+      "Glenn-Anastomose"
+     ],
+     [
+      "fontan",
+      "Fontan-Komplettierung"
+     ],
+     [
+      "norw",
+      "Norwood-OP"
+     ]
+    ],
+    "cols": [
+     "im OP",
+     "< 6 h",
+     "6–24 h",
+     "24–72 h",
+     "> 72 h"
+    ],
+    "nr": "4.1",
+    "var": "F4_1"
+   },
+   {
+    "id": "D2",
+    "type": "single",
+    "text": "Bevorzugte Weaning-Strategie",
+    "options": [
+     "Schrittweise Reduktion im druckunterstützten Modus (CPAP + ASB)",
+     "Reduktion der SIMV-Frequenz",
+     "Automatisiertes Weaning (z. B. ASV, SmartCare, NAVA)",
+     "Direkte Extubation aus kontrollierter Beatmung"
+    ],
+    "cols": 2,
+    "nr": "4.2",
+    "var": "F4_2"
+   },
+   {
+    "id": "D3",
+    "type": "single",
+    "text": "Wird vor der Extubation ein Spontanatmungsversuch (SBT) durchgeführt?",
+    "options": [
+     "Ja, standardisiert",
+     "Ja, nicht standardisiert",
+     "Nein"
+    ],
+    "cols": 3,
+    "nr": "4.3",
+    "var": "F4_3"
+   },
+   {
+    "id": "D4",
+    "type": "multi",
+    "text": "Regelmäßig angewandte Extubationskriterien",
+    "options": [
+     "FiO2 ≤ 0,4",
+     "PEEP ≤ 5 cmH2O",
+     "ASB / ΔP ≤ 10 cmH2O",
+     "Tubusleckage (Cuff-Leak-Test)",
+     "Laktat normalisiert",
+     "Niedrig dosierte / keine Katecholamine",
+     "Ausreichende Vigilanz / Schutzreflexe",
+     "Kein fester Kriterienkatalog"
+    ],
+    "cols": 2,
+    "nr": "4.4",
+    "var": "F4_4"
+   },
+   {
+    "id": "D5",
+    "type": "single",
+    "text": "Prophylaktische Kortikosteroide vor Extubation",
+    "options": [
+     "Routinemäßig",
+     "Nur bei Risikofaktoren (z. B. lange Beatmung, Stridor)",
+     "Nie"
+    ],
+    "cols": 3,
+    "nr": "4.5",
+    "var": "F4_5"
+   },
+   {
+    "id": "D6",
+    "type": "single",
+    "text": "Bis zu welcher Adrenalindosis wird extubiert?",
+    "options": [
+     "Nur ohne Adrenalin",
+     "≤ 0,05 µg/kg/min",
+     "≤ 0,1 µg/kg/min",
+     "Keine feste Grenze"
+    ],
+    "cols": 4,
+    "nr": "4.6",
+    "var": "F4_6"
+   }
+  ]
+ ],
+ [
+  "Nicht-invasive Atemunterstützung (NIV / High-Flow)",
+  [
+   {
+    "id": "E1",
+    "type": "single",
+    "text": "Atemunterstützung unmittelbar nach Extubation (Standard)",
+    "options": [
+     "Routinemäßig High-Flow (HFNC)",
+     "Routinemäßig NIV / CPAP",
+     "Nur bei klinischem Bedarf",
+     "Low-Flow-Sauerstoff"
+    ],
+    "cols": 2,
+    "nr": "5.1",
+    "var": "F5_1"
+   },
+   {
+    "id": "E2",
+    "type": "single",
+    "text": "Typischer HFNC-Flow bei Säuglingen",
+    "options": [
+     "< 1 l/kg/min",
+     "1–2 l/kg/min",
+     "> 2 l/kg/min",
+     "Fester Flow unabhängig vom Gewicht"
+    ],
+    "cols": 4,
+    "nr": "5.2",
+    "var": "F5_2"
+   },
+   {
+    "id": "E3",
+    "type": "multi",
+    "text": "Eingesetzte NIV-Verfahren",
+    "options": [
+     "CPAP",
+     "NIPPV / BiPAP",
+     "NIV-NAVA",
+     "Helm",
+     "Keine NIV"
+    ],
+    "cols": 5,
+    "nr": "5.3",
+    "var": "F5_3"
+   },
+   {
+    "id": "E4",
+    "type": "multi",
+    "text": "Sedierung unter NIV",
+    "options": [
+     "Dexmedetomidin",
+     "Clonidin",
+     "Chloralhydrat",
+     "Midazolam",
+     "Keine"
+    ],
+    "cols": 5,
+    "nr": "5.4",
+    "var": "F5_4"
+   }
+  ]
+ ],
+ [
+  "Hämodynamik und Katecholamine",
+  [
+   {
+    "id": "F1",
+    "type": "multi",
+    "text": "Welche Substanzen laufen beim Standardpatienten routinemäßig bereits ab Abgang von der HLM?",
+    "options": [
+     "Milrinon",
+     "Adrenalin",
+     "Dobutamin",
+     "Dopamin",
+     "Noradrenalin",
+     "Levosimendan",
+     "Keine routinemäßig"
+    ],
+    "cols": 4,
+    "nr": "6.1",
+    "var": "F6_1"
+   },
+   {
+    "id": "F2",
+    "type": "single",
+    "text": "Erste Eskalation bei Low-Cardiac-Output-Syndrom",
+    "options": [
+     "Adrenalin",
+     "Milrinon (Beginn/Steigerung)",
+     "Dobutamin",
+     "Levosimendan",
+     "Dopamin"
+    ],
+    "cols": 5,
+    "nr": "6.2",
+    "var": "F6_2"
+   },
+   {
+    "id": "F3",
+    "type": "multi",
+    "text": "Eingesetzt bei Vasoplegie",
+    "options": [
+     "Noradrenalin",
+     "Vasopressin",
+     "Terlipressin",
+     "Hydrocortison",
+     "Methylenblau"
+    ],
+    "cols": 5,
+    "nr": "6.3",
+    "var": "F6_3"
+   },
+   {
+    "id": "F4",
+    "type": "multi",
+    "text": "Routinemäßiges hämodynamisches Monitoring (über Standardmonitoring hinaus)",
+    "options": [
+     "NIRS zerebral",
+     "NIRS somatisch / renal",
+     "Laktat seriell",
+     "ScvO2",
+     "Linksatrialer Druck",
+     "Transpulmonale Thermodilution (PiCCO)",
+     "Echokardiographie (bettseitig, regelmäßig)"
+    ],
+    "cols": 3,
+    "nr": "6.4",
+    "var": "F6_4"
+   },
+   {
+    "id": "F5",
+    "type": "multi",
+    "text": "Erstlinientherapie bei junktionaler ektoper Tachykardie (JET)",
+    "options": [
+     "Kühlung",
+     "Reduktion von Katecholaminen",
+     "Atriales Pacing",
+     "Amiodaron",
+     "Dexmedetomidin",
+     "Esmolol / Landiolol",
+     "Magnesium"
+    ],
+    "cols": 4,
+    "nr": "6.5",
+    "var": "F6_5"
+   }
+  ]
+ ],
+ [
+  "Flüssigkeit und Diuretika",
+  [
+   {
+    "id": "G1",
+    "type": "single",
+    "text": "Flüssigkeitszufuhr am OP-Tag (Anteil des Erhaltungsbedarfs)",
+    "options": [
+     "≤ 50 %",
+     "51–75 %",
+     "76–100 %",
+     "Nicht standardisiert"
+    ],
+    "cols": 4,
+    "nr": "7.1",
+    "var": "F7_1"
+   },
+   {
+    "id": "G2",
+    "type": "single",
+    "text": "Beginn der Diuretikatherapie (Standardpatient)",
+    "options": [
+     "OP-Tag",
+     "1. postoperativer Tag",
+     "≥ 2. postoperativer Tag",
+     "Nur nach Bedarf"
+    ],
+    "cols": 4,
+    "nr": "7.2",
+    "var": "F7_2"
+   },
+   {
+    "id": "G3",
+    "type": "single",
+    "text": "Bevorzugte Applikation von Furosemid",
+    "options": [
+     "Intermittierende Boli",
+     "Kontinuierliche Infusion",
+     "Kontinuierlich, nach initialen Boli"
+    ],
+    "cols": 3,
+    "nr": "7.3",
+    "var": "F7_3"
+   },
+   {
+    "id": "G4",
+    "type": "multi",
+    "text": "Zusätzlich eingesetzte Diuretika",
+    "options": [
+     "Hydrochlorothiazid",
+     "Spironolacton",
+     "Torasemid",
+     "Etacrynsäure",
+     "Acetazolamid",
+     "Theophyllin"
+    ],
+    "cols": 3,
+    "nr": "7.4",
+    "var": "F7_4"
+   },
+   {
+    "id": "G5",
+    "type": "single",
+    "text": "Intraoperative Anlage eines Peritonealdialysekatheters bei Neugeborenen mit komplexen Eingriffen",
+    "options": [
+     "Routinemäßig",
+     "Bei ausgewählten Patienten",
+     "Nie"
+    ],
+    "cols": 3,
+    "nr": "7.5",
+    "var": "F7_5"
+   }
+  ]
+ ],
+ [
+  "Kostaufbau und Ernährung",
+  [
+   {
+    "id": "H1",
+    "type": "single",
+    "text": "Beginn der enteralen Ernährung bei beatmeten, stabilen Patienten",
+    "options": [
+     "≤ 24 h postoperativ",
+     "24–48 h postoperativ",
+     "> 48 h postoperativ",
+     "Erst nach Extubation"
+    ],
+    "cols": 4,
+    "nr": "8.1",
+    "var": "F8_1"
+   },
+   {
+    "id": "H2",
+    "type": "single",
+    "text": "Kostaufbau nach Extubation",
+    "options": [
+     "Nach schriftlichem Schema",
+     "Individuell, ohne Schema"
+    ],
+    "cols": 2,
+    "nr": "8.2",
+    "var": "F8_2"
+   },
+   {
+    "id": "H3",
+    "type": "single",
+    "text": "Zielkalorien für Säuglinge in der Rekonvaleszenz (kcal/kg/d)",
+    "options": [
+     "< 100",
+     "100–120",
+     "121–150",
+     "> 150",
+     "Nicht festgelegt"
+    ],
+    "cols": 5,
+    "nr": "8.3",
+    "var": "F8_3"
+   },
+   {
+    "id": "H4",
+    "type": "single",
+    "text": "Beginn der parenteralen Ernährung bei unzureichendem enteralem Aufbau",
+    "options": [
+     "Ab 1. postoperativem Tag",
+     "Ab 3. Tag",
+     "Ab 5.–7. Tag",
+     "Nicht standardisiert"
+    ],
+    "cols": 4,
+    "nr": "8.4",
+    "var": "F8_4"
+   },
+   {
+    "id": "H5",
+    "type": "single",
+    "text": "Enterale Ernährung präoperativ bei duktusabhängigem Systemkreislauf (unter Prostaglandin)",
+    "options": [
+     "Nahrungskarenz",
+     "Trophische Ernährung",
+     "Volle enterale Ernährung"
+    ],
+    "cols": 3,
+    "nr": "8.5",
+    "var": "F8_5"
+   },
+   {
+    "id": "H6",
+    "type": "multi",
+    "text": "Routinemäßige Maßnahmen zur Ernährungsoptimierung",
+    "options": [
+     "Anreicherung von Muttermilch / Formula",
+     "Hochkalorische Spezialnahrung",
+     "Ernährungsberatung / Diätassistenz",
+     "Logopädie / Schluckdiagnostik",
+     "Frühzeitige Magensonde für die Entlassung"
+    ],
+    "cols": 2,
+    "nr": "8.6",
+    "var": "F8_6"
+   },
+   {
+    "id": "H7",
+    "type": "multi",
+    "text": "Erstmaßnahmen bei Chylothorax",
+    "options": [
+     "MCT-Diät",
+     "Nahrungskarenz + parenterale Ernährung",
+     "Octreotid",
+     "Steroide"
+    ],
+    "cols": 4,
+    "nr": "8.7",
+    "var": "F8_7"
+   }
+  ]
+ ],
+ [
+  "Weitere Therapiestandards",
+  [
+   {
+    "id": "I1",
+    "type": "single",
+    "text": "Dauer der perioperativen Antibiotikaprophylaxe (geschlossener Thorax)",
+    "options": [
+     "≤ 24 h",
+     "24–48 h",
+     "> 48 h",
+     "Bis Entfernung der Drainagen"
+    ],
+    "cols": 4,
+    "nr": "9.1",
+    "var": "F9_1"
+   },
+   {
+    "id": "I2",
+    "type": "params",
+    "text": "Hämoglobin-Transfusionsschwelle bei stabilen Patienten (g/dl)",
+    "note": "je Zeile eine Antwort",
+    "rows": [
+     [
+      "biv",
+      "Biventrikuläre Zirkulation",
+      [
+       "< 7",
+       "7–8",
+       "8–10",
+       "> 10",
+       "nicht festgelegt"
+      ]
+     ],
+     [
+      "zyan",
+      "Zyanotische / univentrikuläre Zirkulation",
+      [
+       "< 10",
+       "10–12",
+       "12–14",
+       "> 14",
+       "nicht festgelegt"
+      ]
+     ]
+    ],
+    "nr": "9.2",
+    "var": "F9_2"
+   },
+   {
+    "id": "I3",
+    "type": "single",
+    "text": "Stressulkusprophylaxe",
+    "options": [
+     "Routinemäßig bei allen",
+     "Nur bei Risikofaktoren",
+     "Keine"
+    ],
+    "cols": 3,
+    "nr": "9.3",
+    "var": "F9_3"
+   },
+   {
+    "id": "I4",
+    "type": "multi",
+    "text": "Antikoagulation nach aortopulmonalem Shunt",
+    "options": [
+     "Unfraktioniertes Heparin",
+     "Niedermolekulares Heparin",
+     "Acetylsalicylsäure",
+     "Clopidogrel"
+    ],
+    "cols": 4,
+    "nr": "9.4",
+    "var": "F9_4"
+   }
+  ]
+ ],
+ [
+  "Abschluss",
+  [
+   {
+    "id": "J1",
+    "type": "text",
+    "text": "Anmerkungen oder Besonderheiten Ihres Zentrums",
+    "lines": 3,
+    "nr": "10.1",
+    "var": "F10_1"
+   },
+   {
+    "id": "J2",
+    "type": "single",
+    "text": "Möchten Sie die Ergebnisse der Umfrage erhalten?",
+    "options": [
+     "Ja (bitte E-Mail-Adresse unten angeben)",
+     "Nein"
+    ],
+    "cols": 2,
+    "nr": "10.2",
+    "var": "F10_2"
+   }
+  ]
+ ]
+]

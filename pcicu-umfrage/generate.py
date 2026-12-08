@@ -350,3 +350,7 @@ with open(OUT / "dateneingabe.csv", "w", newline="", encoding="utf-8-sig") as f:
     csv.writer(f, delimiter=";").writerow(variables)
 
 print(f"{n_items} Fragen, {len(variables)} Variablen")
+
+# Daten für build_docx.js (Word-Version)
+import json
+(OUT / "fragen.json").write_text(json.dumps([[t, qs] for _, t, qs in SECTIONS], ensure_ascii=False, indent=1), encoding="utf-8")
